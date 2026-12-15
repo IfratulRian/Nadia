@@ -7,12 +7,12 @@
  {
   "lang": "Hindi",
   "text": "Sarah",
-  "font": "devanagari"
+  "font": "latin"
  },
  {
   "lang": "Bengali",
   "text": "Sarah",
-  "font": "bengali"
+  "font": "latin"
  },
  {
   "lang": "French",
@@ -42,23 +42,22 @@
  {
   "lang": "Japanese",
   "text": "Sarah",
-  "font": "jp"
+  "font": "latin"
  },
  {
   "lang": "Korean",
   "text": "Sarah",
-  "font": "kr"
+  "font": "latin"
  },
  {
   "lang": "Chinese (Simplified)",
   "text": "Sarah",
-  "font": "sc"
+  "font": "latin"
  },
  {
   "lang": "Arabic",
   "text": "Sarah",
-  "font": "arabic",
-  "rtl": true
+  "font": "latin"
  },
  {
   "lang": "Russian",
@@ -73,12 +72,12 @@
  {
   "lang": "Thai",
   "text": "Sarah",
-  "font": "thai"
+  "font": "latin"
  },
  {
   "lang": "Greek",
   "text": "Sarah",
-  "font": "greek"
+  "font": "latin"
  },
  {
   "lang": "Dutch",
@@ -93,95 +92,92 @@
  {
   "lang": "Chinese (Traditional)",
   "text": "Sarah",
-  "font": "tc"
+  "font": "latin"
  },
  {
   "lang": "Marathi",
   "text": "Sarah",
-  "font": "devanagari"
+  "font": "latin"
  },
  {
   "lang": "Nepali",
   "text": "Sarah",
-  "font": "devanagari"
+  "font": "latin"
  },
  {
   "lang": "Tamil",
   "text": "Sarah",
-  "font": "tamil"
+  "font": "latin"
  },
  {
   "lang": "Telugu",
   "text": "Sarah",
-  "font": "telugu"
+  "font": "latin"
  },
  {
   "lang": "Gujarati",
   "text": "Sarah",
-  "font": "gujarati"
+  "font": "latin"
  },
  {
   "lang": "Kannada",
   "text": "Sarah",
-  "font": "kannada"
+  "font": "latin"
  },
  {
   "lang": "Malayalam",
   "text": "Sarah",
-  "font": "malayalam"
+  "font": "latin"
  },
  {
   "lang": "Punjabi",
   "text": "Sarah",
-  "font": "gurmukhi"
+  "font": "latin"
  },
  {
   "lang": "Odia",
   "text": "Sarah",
-  "font": "oriya"
+  "font": "latin"
  },
  {
   "lang": "Urdu",
   "text": "Sarah",
-  "font": "urdu",
-  "rtl": true
+  "font": "latin"
  },
  {
   "lang": "Persian",
   "text": "Sarah",
-  "font": "arabic",
-  "rtl": true
+  "font": "latin"
  },
  {
   "lang": "Hebrew",
   "text": "Sarah",
-  "font": "hebrew",
-  "rtl": true
+  "font": "latin"
  },
  {
   "lang": "Sinhala",
   "text": "Sarah",
-  "font": "sinhala"
+  "font": "latin"
  },
  {
   "lang": "Khmer",
   "text": "Sarah",
-  "font": "khmer"
+  "font": "latin"
  },
  {
   "lang": "Armenian",
   "text": "Sarah",
-  "font": "armenian"
+  "font": "latin"
  },
  {
   "lang": "Georgian",
   "text": "Sarah",
-  "font": "georgian"
+  "font": "latin"
  },
  {
   "lang": "Amharic",
   "text": "Sarah",
-  "font": "ethiopic"
+  "font": "latin"
  },
  {
   "lang": "Ukrainian",
@@ -301,39 +297,37 @@
  {
   "lang": "Sanskrit",
   "text": "Sarah",
-  "font": "devanagari"
+  "font": "latin"
  },
  {
   "lang": "Assamese",
   "text": "Sarah",
-  "font": "bengali"
+  "font": "latin"
  },
  {
   "lang": "Korean (formal)",
   "text": "Sarah",
-  "font": "kr"
+  "font": "latin"
  },
  {
   "lang": "Lao",
   "text": "Sarah",
-  "font": "lao"
+  "font": "latin"
  },
  {
   "lang": "Burmese",
   "text": "Sarah",
-  "font": "myanmar"
+  "font": "latin"
  },
  {
   "lang": "Pashto",
   "text": "Sarah",
-  "font": "arabic",
-  "rtl": true
+  "font": "latin"
  },
  {
   "lang": "Yiddish",
   "text": "Sarah",
-  "font": "hebrew",
-  "rtl": true
+  "font": "latin"
  },
  {
   "lang": "Afrikaans",

@@ -6,10 +6,10 @@ const urls = import.meta.glob('../fonts/*.woff2', { eager: true, query: '?url', 
 
 const FALLBACK = '"Nirmala UI","Noto Sans","Segoe UI","Yu Gothic","Malgun Gothic","Microsoft YaHei","Leelawadee UI",serif'
 
-export async function loadFonts() {
+export async function loadFonts(keys = manifest.map((m) => m.key)) {
   const stacks = {}
   await Promise.all(
-    manifest.map(async (m) => {
+    manifest.filter((m) => keys.includes(m.key)).map(async (m) => {
       const url = urls[`../fonts/${m.file}`]
       ;(stacks[m.key] ||= []).push(m.family)
       try {

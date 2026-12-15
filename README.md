@@ -14,6 +14,7 @@ npm run build:single   # one self-contained HTML file in dist-single/
 ```
 
 There's no on-screen UI. After the 30-second sequence, drag to orbit and scroll or pinch to zoom. Press **R** to replay.
+If WebGL is unavailable, a responsive text-flower fallback is shown instead.
 Dev-only URL helpers: `?seek=18&pause` freezes a moment, and `&view=radius,azimuth,elevation,targetY` sets the camera.
 
 ## Structure
