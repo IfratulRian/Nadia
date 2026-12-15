@@ -28,7 +28,10 @@ export default function CameraController({ cam, uniforms, free }) {
     const fixed = new THREE.Vector3(0, cam.ty, 0)
     target.current.copy(fixed).lerp(tmp, cam.follow)
     const aspect = size.width / size.height
-    const r = cam.radius / Math.min(1, aspect * 0.95)
+    const portrait = aspect < 0.75
+    const closeup = portrait ? THREE.MathUtils.smoothstep(cam.ty, 4.8, 6) : 0
+    const portraitScale = 1 / Math.min(1, aspect * 0.95)
+    const r = cam.radius * THREE.MathUtils.lerp(portraitScale, 1, closeup)
     const az = cam.az * DEG, el = cam.el * DEG
     camera.position.set(
       target.current.x + r * Math.cos(el) * Math.sin(az),
