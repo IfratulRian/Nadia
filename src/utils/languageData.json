@@ -1,0 +1,593 @@
+[
+ {
+  "lang": "English",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Hindi",
+  "text": "Sarah",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Bengali",
+  "text": "Sarah",
+  "font": "bengali"
+ },
+ {
+  "lang": "French",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Spanish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Portuguese",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Italian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "German",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Japanese",
+  "text": "Sarah",
+  "font": "jp"
+ },
+ {
+  "lang": "Korean",
+  "text": "Sarah",
+  "font": "kr"
+ },
+ {
+  "lang": "Chinese (Simplified)",
+  "text": "Sarah",
+  "font": "sc"
+ },
+ {
+  "lang": "Arabic",
+  "text": "Sarah",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Russian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Thai",
+  "text": "Sarah",
+  "font": "thai"
+ },
+ {
+  "lang": "Greek",
+  "text": "Sarah",
+  "font": "greek"
+ },
+ {
+  "lang": "Dutch",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Indonesian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Chinese (Traditional)",
+  "text": "Sarah",
+  "font": "tc"
+ },
+ {
+  "lang": "Marathi",
+  "text": "Sarah",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Nepali",
+  "text": "Sarah",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Tamil",
+  "text": "Sarah",
+  "font": "tamil"
+ },
+ {
+  "lang": "Telugu",
+  "text": "Sarah",
+  "font": "telugu"
+ },
+ {
+  "lang": "Gujarati",
+  "text": "Sarah",
+  "font": "gujarati"
+ },
+ {
+  "lang": "Kannada",
+  "text": "Sarah",
+  "font": "kannada"
+ },
+ {
+  "lang": "Malayalam",
+  "text": "Sarah",
+  "font": "malayalam"
+ },
+ {
+  "lang": "Punjabi",
+  "text": "Sarah",
+  "font": "gurmukhi"
+ },
+ {
+  "lang": "Odia",
+  "text": "Sarah",
+  "font": "oriya"
+ },
+ {
+  "lang": "Urdu",
+  "text": "Sarah",
+  "font": "urdu",
+  "rtl": true
+ },
+ {
+  "lang": "Persian",
+  "text": "Sarah",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Hebrew",
+  "text": "Sarah",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Sinhala",
+  "text": "Sarah",
+  "font": "sinhala"
+ },
+ {
+  "lang": "Khmer",
+  "text": "Sarah",
+  "font": "khmer"
+ },
+ {
+  "lang": "Armenian",
+  "text": "Sarah",
+  "font": "armenian"
+ },
+ {
+  "lang": "Georgian",
+  "text": "Sarah",
+  "font": "georgian"
+ },
+ {
+  "lang": "Amharic",
+  "text": "Sarah",
+  "font": "ethiopic"
+ },
+ {
+  "lang": "Ukrainian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Kazakh",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Mongolian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Vietnamese",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Filipino",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Malay",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Swahili",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Zulu",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Polish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Czech",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Hungarian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Romanian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Swedish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Norwegian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Danish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Finnish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Icelandic",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Irish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Welsh",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Catalan",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Hawaiian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Māori",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Esperanto",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Sanskrit",
+  "text": "Sarah",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Assamese",
+  "text": "Sarah",
+  "font": "bengali"
+ },
+ {
+  "lang": "Korean (formal)",
+  "text": "Sarah",
+  "font": "kr"
+ },
+ {
+  "lang": "Lao",
+  "text": "Sarah",
+  "font": "lao"
+ },
+ {
+  "lang": "Burmese",
+  "text": "Sarah",
+  "font": "myanmar"
+ },
+ {
+  "lang": "Pashto",
+  "text": "Sarah",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Yiddish",
+  "text": "Sarah",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Afrikaans",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Albanian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Basque",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Belarusian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Bulgarian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Croatian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Serbian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Macedonian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovak",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovenian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Estonian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Latvian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Lithuanian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Galician",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Luxembourgish",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Maltese",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Scottish Gaelic",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Faroese",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Breton",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Occitan",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Corsican",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "West Frisian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Yoruba",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Igbo",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Hausa",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Somali",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Xhosa",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Malagasy",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Kinyarwanda",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Tswana",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Shona",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Chichewa",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Lingala",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Wolof",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Oromo",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Azerbaijani",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Uzbek",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkmen",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Kyrgyz",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Tatar",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Tajik",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Kurdish (Kurmanji)",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Javanese",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Sundanese",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Cebuano",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Samoan",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Tongan",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Fijian",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Haitian Creole",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Quechua",
+  "text": "Sarah",
+  "font": "latin"
+ },
+ {
+  "lang": "Guarani",
+  "text": "Sarah",
+  "font": "latin"
+ }
+]
