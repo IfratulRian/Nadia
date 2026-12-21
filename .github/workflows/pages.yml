@@ -1,4 +1,4 @@
-name: Deploy Nadia flower to GitHub Pages
+name: Deploy Sarah flower to GitHub Pages
 
 on:
   push:

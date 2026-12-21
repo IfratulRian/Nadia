@@ -1,6 +1,6 @@
 # The language of love — a cinematic 3D typographic flower
 
-A peony-rose drawn entirely with the name "Nadia" repeated across 117 languages.
+A peony-rose drawn entirely with the name "Sarah" repeated across 117 languages.
 About 23,000 sentences gather out of the dark. They form a tiny closed bud, which rises on a growing stem and opens layer by layer into a full bloom above a glossy black mirror. The whole sequence takes about 30 seconds.
 
 There is no flower mesh anywhere. Every petal, sepal, leaf, the stem and the spiral centre are sentence quads. The parametric surfaces in `src/utils/petalCoordinates.js` only tell sentences where to stand and are never rendered. Remove the text and nothing remains.
@@ -31,7 +31,7 @@ src/
   animations/growthTimeline.js    the 30 s GSAP timeline (flower + camera in one)
   shaders/wordShaders.js          flight, assembly, unfolding, bending, growth, sway, lighting
   utils/
-    languageData.json 117 entries displaying "Nadia"
+    languageData.json 117 entries displaying "Sarah"
     petalCoordinates.js           invisible guides: stem, leaves, sepals, 72 phyllotaxis petals, spiral centre
     typographyPlacement.js        lays sentences end-to-end along guide lines, packs GPU attributes
     textAtlas.js / fonts.js       shaped multilingual glyph atlas from subsetted Noto fonts

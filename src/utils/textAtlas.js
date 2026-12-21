@@ -1,4 +1,4 @@
-// Renders every "Nadia" phrase once into a single texture atlas.
+// Renders every "Sarah" phrase once into a single texture atlas.
 // The browser's own text shaper does the work, so Devanagari conjuncts, Bengali,
 // Tamil, Thai, Khmer, Nastaliq Urdu and joined Arabic all render correctly.
 import * as THREE from 'three'
