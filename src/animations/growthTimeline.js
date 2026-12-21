@@ -8,7 +8,7 @@ import gsap from 'gsap'
  *  10–16 outer petals unfold one by one
  *  16–23 inner petals assemble and bloom; the spiral centre forms
  *  23–27 full bloom settles
- * 27–30 tight close-up of the "Sarah" lettering, then free orbit
+ * 27–30 tight close-up of the "Nadia" lettering, then free orbit
  */
 export const DURATION = 30
 

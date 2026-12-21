@@ -4,21 +4,21 @@ export default function CanvasFallback() {
       className="canvas-fallback"
       viewBox="0 0 400 600"
       role="img"
-      aria-label="A flower made of the name Sarah"
+      aria-label="A flower made of the name Nadia"
       preserveAspectRatio="xMidYMid meet"
     >
       <defs>
         <pattern id="petal-words" width="72" height="24" patternUnits="userSpaceOnUse">
           <rect width="72" height="24" fill="#6c1233" />
-          <text x="2" y="17" fill="#ffd7e1" fontSize="14" fontFamily="serif">Sarah</text>
+          <text x="2" y="17" fill="#ffd7e1" fontSize="14" fontFamily="serif">Nadia</text>
         </pattern>
         <pattern id="leaf-words" width="72" height="24" patternUnits="userSpaceOnUse">
           <rect width="72" height="24" fill="#17452e" />
-          <text x="2" y="17" fill="#b9e2c4" fontSize="14" fontFamily="serif">Sarah</text>
+          <text x="2" y="17" fill="#b9e2c4" fontSize="14" fontFamily="serif">Nadia</text>
         </pattern>
         <pattern id="center-words" width="64" height="22" patternUnits="userSpaceOnUse">
           <rect width="64" height="22" fill="#ad6b57" />
-          <text x="2" y="16" fill="#fff0d4" fontSize="13" fontFamily="serif">Sarah</text>
+          <text x="2" y="16" fill="#fff0d4" fontSize="13" fontFamily="serif">Nadia</text>
         </pattern>
       </defs>
       <g stroke="#38704c" strokeWidth="2">
